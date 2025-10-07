@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# Calculadora de Propina y Consumo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada en React + TypeScript para calcular el total a pagar en un restaurante, incluyendo la propina, de manera rápida y sencilla.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Selección de productos de un menú dinámico.
+- Cálculo automático de subtotal, propina (10%, 20%, 30%) y total.
+- Visualización y edición del pedido en tiempo real.
+- Interfaz moderna y responsiva con TailwindCSS.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vitejs.dev/)
+- [TailwindCSS](https://tailwindcss.com/)
+- [SweetAlert2](https://sweetalert2.github.io/)
 
-## Expanding the ESLint configuration
+## Instalación y uso
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clona el repositorio:
+	```bash
+	git clone https://github.com/CybrDev-F404x/tipcalc.git
+	cd calculadora_propina
+	```
+2. Instala las dependencias:
+	```bash
+	npm install
+	```
+3. Inicia el servidor de desarrollo:
+	```bash
+	npm run dev
+	```
+4. Abre [http://localhost:5173](http://localhost:5173) en tu navegador.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Estructura del proyecto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- `src/components/`: Componentes principales de la UI (menú, pedido, totales, propina).
+- `src/data/db.ts`: Datos del menú.
+- `src/hooks/useOrder.ts`: Lógica de gestión del pedido y propina.
+- `src/helpers/`: Funciones auxiliares.
+- `src/types/`: Tipos TypeScript usados en la app.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Scripts disponibles
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- `npm run dev`: Inicia el entorno de desarrollo.
+- `npm run build`: Compila la aplicación para producción.
+- `npm run preview`: Previsualiza la app de producción.
+- `npm run lint`: Ejecuta el linter.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Licencia
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+MIT
