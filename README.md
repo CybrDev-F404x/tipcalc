@@ -12,6 +12,7 @@ Aplicación web desarrollada en React + TypeScript para calcular el total a paga
 ##  Ver el Proyecto
 
 Puedes ver la versión desplegada y en vivo de la tienda de guitarras en el siguiente enlace:
+<br>
 [TipCalc](https://tipcalc-b54b1d.netlify.app/)
 
 ## Tecnologías utilizadas
