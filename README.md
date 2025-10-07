@@ -48,7 +48,3 @@ Aplicación web desarrollada en React + TypeScript para calcular el total a paga
 - `npm run build`: Compila la aplicación para producción.
 - `npm run preview`: Previsualiza la app de producción.
 - `npm run lint`: Ejecuta el linter.
-
-## Licencia
-
-MIT
